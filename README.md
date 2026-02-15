@@ -14,4 +14,3 @@ Suitable for real-time systems<br/>
 Network health monitoring<br/>
 Service reachability checks<br/>
 Latency diagnostics<br/>
-Performance benchmarking<br/>
